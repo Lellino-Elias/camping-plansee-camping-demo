@@ -88,7 +88,7 @@ const campingPlansee: CampsiteConfig = {
       {
         title: "Mobile Homes willkommen",
         text: "Auch Mobile Homes sind das ganze Jahr über willkommen — mitten in der Tiroler Bergwelt am Plansee.",
-        image: { src: `${IMG}/gallery-dd8e6c57d0.webp`, alt: "Mobile Homes und Wohnwagen am Plansee aus der Luft" },
+        image: { src: `${IMG}/gallery-2f232abbec.webp`, alt: "Camping Seespitz am Plansee aus der Luft – Stellplätze und Wohnwagen in der Sommersonne" },
       },
       {
         title: "Baden im Bergsee",
@@ -172,10 +172,10 @@ const campingPlansee: CampsiteConfig = {
     tag: "Das ganze Jahr geöffnet",
     moreCount: 24,
     images: [
-      { src: `${IMG}/gallery-251964dace.webp`, alt: "Weitläufiger Blick auf Camping Sennalpe mit Wohnwagen und den türkisen Plansee" },
+      { src: `${IMG}/accommodation-46f0d82114.webp`, alt: "Ferienhaus in Tiroler Holzbauweise am Camping Plansee mit Bergblick und Terrasse" },
       { src: `${IMG}/gallery-e32b6e4ef6.webp`, alt: "Restaurant Musteralpe mit weidenden Kühen am Plansee" },
       { src: `${IMG}/gallery-3fff679fc2.webp`, alt: "Morgenstimmung über dem Plansee" },
-      { src: `${IMG}/gallery-92a63c3fbc.webp`, alt: "Blick über den Plansee von der Terrasse" },
+      { src: `${IMG}/gallery-72f07740f1.webp`, alt: "Gravelbiker auf dem Panoramaweg über dem Plansee in der Tiroler Bergwelt" },
     ],
   },
 
